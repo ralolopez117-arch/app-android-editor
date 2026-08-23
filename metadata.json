@@ -1,0 +1,7 @@
+{
+  "name": "NovaCut",
+  "description": "Pro mobile video editor for content creators featuring multi-track timeline, keyframe animation, velocity speed curves, chroma key, AI auto-captions, M3 Expressive design, and 4K export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
